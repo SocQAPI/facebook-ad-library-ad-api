@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "endpointId": "facebook-ad-library-ad",
+  "templateVersion": "2.0.0",
+  "method": "POST",
+  "path": "/v1/facebook-ad-library/ad",
+  "landingPage": "https://socq.ai/apis/facebook-ad-library/ad",
+  "docsPage": "https://docs.socq.ai/api-manual/facebook-ad-library/ad",
+  "generatedFrom": "SocQAPI/socq-example-template"
+}
